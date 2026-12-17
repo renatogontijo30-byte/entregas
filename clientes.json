@@ -1,0 +1,25 @@
+{
+  "produtora": "Renato Gontijo",
+  "whatsapp": "",
+  "clientes": {
+    "exemplo-ana-e-joao": {
+      "noivos": "Ana & João",
+      "dataCasamento": "2026-11-21",
+      "local": "Belo Horizonte · MG",
+      "dataEnvio": "2026-12-17",
+      "qualidade": "4K",
+      "capa": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&w=2400",
+      "destaques": [
+        "https://images.pexels.com/photos/265722/pexels-photo-265722.jpeg?auto=compress&w=1200",
+        "https://images.pexels.com/photos/1043902/pexels-photo-1043902.jpeg?auto=compress&w=1200",
+        "https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&w=1200",
+        "https://images.pexels.com/photos/1488315/pexels-photo-1488315.jpeg?auto=compress&w=1200",
+        "https://images.pexels.com/photos/1707310/pexels-photo-1707310.jpeg?auto=compress&w=1200"
+      ],
+      "trailer": "",
+      "filme": "",
+      "pastaFotos": "",
+      "pastaVideos": ""
+    }
+  }
+}
