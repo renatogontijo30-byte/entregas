@@ -232,7 +232,7 @@ function renderizar(c, ms, fim) {
 
   app.innerHTML = `
   <div class="hero">
-    <div class="hero-bg" style="background-image:url('${capa}')"></div>
+    <div class="hero-bg" style="background-image:url('${capa}');background-position:${esc(c.capaPosicao || 'center 30%')}"></div>
     <div class="hero-vid" id="heroVid"><div id="heroPlayer"></div></div>
     <div class="hero-ctrl" id="heroCtrl">
       <button id="btnSom" title="Ativar som" onclick="alternarSom()">🔇</button>
